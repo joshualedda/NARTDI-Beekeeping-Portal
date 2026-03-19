@@ -7,18 +7,18 @@ import b1_1  from '../assets/trainings/beekeeping-1/1.jpg';
 import b1_r1 from '../assets/trainings/beekeeping-1/training-recap-1.jpg';
 import b1_r2 from '../assets/trainings/beekeeping-1/training-recap-2.jpg';
 import b1_r3 from '../assets/trainings/beekeeping-1/training-recap-3.jpg';
-import b2_1  from '../assets/trainings/beekeeping-2/1.JPG';
-import b2_r1 from '../assets/trainings/beekeeping-2/training-recap-1.JPG';
-import b2_r2 from '../assets/trainings/beekeeping-2/training-recap-2.JPG';
+import b2_1  from '../assets/trainings/beekeeping-2/1.jpg';
+import b2_r1 from '../assets/trainings/beekeeping-2/training-recap-1.jpg';
+import b2_r2 from '../assets/trainings/beekeeping-2/training-recap-2.jpg';
 import b2_r3 from '../assets/trainings/beekeeping-2/training-recap-3.jpg';
-import b3_1  from '../assets/trainings/beekeeping-3/1.JPG';
-import b3_2  from '../assets/trainings/beekeeping-3/2.JPG';
-import b3_3  from '../assets/trainings/beekeeping-3/3.JPG';
-import b3_4  from '../assets/trainings/beekeeping-3/4.JPG';
-import b3_5  from '../assets/trainings/beekeeping-3/5.JPG';
-import b3_6  from '../assets/trainings/beekeeping-3/6.JPG';
-import b3_7  from '../assets/trainings/beekeeping-3/7.JPG';
-import b3_8  from '../assets/trainings/beekeeping-3/8.JPG';
+import b3_1  from '../assets/trainings/beekeeping-3/1.jpg';
+import b3_2  from '../assets/trainings/beekeeping-3/2.jpg';
+import b3_3  from '../assets/trainings/beekeeping-3/3.jpg';
+import b3_4  from '../assets/trainings/beekeeping-3/4.jpg';
+import b3_5  from '../assets/trainings/beekeeping-3/5.jpg';
+import b3_6  from '../assets/trainings/beekeeping-3/6.jpg';
+import b3_7  from '../assets/trainings/beekeeping-3/7.jpg';
+import b3_8  from '../assets/trainings/beekeeping-3/8.jpg';
 
 // ── Gallery data (visitor-focused captions) ───────────
 const GALLERY = [
