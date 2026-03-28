@@ -2,9 +2,9 @@ import { motion } from 'motion/react';
 import { ZoomIn } from 'lucide-react';
 
 import img1 from '../assets/trainings/beekeeping-1/1.jpg';
-import img2 from '../assets/trainings/beekeeping-2/1.JPG';
+import img2 from '../assets/trainings/beekeeping-2/1.jpg';
 import img3 from '../assets/trainings/beekeeping-1/training-recap-1.jpg';
-import img4 from '../assets/trainings/beekeeping-2/training-recap-2.JPG';
+import img4 from '../assets/trainings/beekeeping-2/training-recap-2.jpg';
 import img5 from '../assets/trainings/beekeeping-1/training-recap-2.jpg';
 import img6 from '../assets/trainings/beekeeping-1/training-recap-3.jpg';
 import img7 from '../assets/trainings/beekeeping-2/training-recap-3.jpg';
